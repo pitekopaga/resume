@@ -3,7 +3,7 @@ Resume, CV, and professional portfolio showcasing multidisciplinary expertise in
 
 # Scott Elliott - Professional Profile
 
-**Systems-thinking technologist bridging legal operations, software engineering, and cloud infrastructure.**
+**Systems-thinking technologist bridging legal operations and software engineering, with a growing focus on cloud infrastructure.**
 
 ## 📄 Resume Documents
 - **[Resume (PDF)](ScottElliott_Resume.pdf)** - Print-ready version
@@ -24,19 +24,18 @@ Resume, CV, and professional portfolio showcasing multidisciplinary expertise in
 - 📍 Kenmore, WA
 - 📱 206-451-0492
 - **Preferred Communication:** Email
-- **Response Time:** Typically within 24 hours
 
 ## 🛠️ Technical Expertise
 
 ### Software Engineering
-- **Languages:** Python, Java, C++, TypeScript, SQL, R
+- **Languages:** Python, Java, C++, TypeScript, JavaScript, SQL, PowerShell, R
 - **Core Competencies:** Object-Oriented Design, Data Structures & Algorithms, Software Architecture, Systems Design, Database Management
 - **Development Practices:** Agile/Scrum, CI/CD, Test Automation, System Modeling, API Design, Cloud Computing
 - **Tools:** Git, Docker, GitHub Actions, VS Code, Visual Studio, jGRASP, R Studio, Relativity, PlantUML, FOIAXpress, SharePoint
 
 ### Cloud & Security
 - **Cloud Platforms:** Microsoft Azure (fundamentals), AWS (fundamentals)
-- **Security:** CompTIA Security+, CompTIA Network+
+- **Security & Access:** Identity and access management, role-based access control
 - **Networking:** TCP/IP socket programming, RESTful API design and integration
 
 ### Domain-Informed Systems
@@ -61,7 +60,7 @@ Resume, CV, and professional portfolio showcasing multidisciplinary expertise in
 
 ### Python & Automation
 - **Photo Downloader & Organizer** – Web scraping, file system automation, and duplicate removal ([repo](https://github.com/pitekopaga/python/tree/main/06-photo-downloader))
-- **FOIA Integrity Tool** – Deployed at EPA Region 10; reduced manual cleanup by 15%
+- **FOIA Integrity Tool** – Deployed at EPA Region 10 to sanitize file names
 
 ## 🎓 Education & Certifications
 - **Graduate Certificate in Software Design & Development** – University of Washington Bothell (Completed June 2026)
@@ -70,6 +69,7 @@ Resume, CV, and professional portfolio showcasing multidisciplinary expertise in
 - **Associate's Degree, Integrated Studies** – Cascadia College (2004)
 
 ### Certifications
+- **AWS Certified Cloud Practitioner** (December 2026)
 - **CompTIA Security+** (March 2026)
 - **CompTIA Network+** (October 2026)
 - **Microsoft Certified: Azure Fundamentals (AZ-900)** (November 2026)
@@ -83,23 +83,23 @@ Resume, CV, and professional portfolio showcasing multidisciplinary expertise in
 
 ### Inslee Best Doezie & Ryder, P.S. – Bellevue, WA
 **Legal Operations & Financial Systems Analyst / Product Owner** (April 2026 – Present)
-- Manage firmwide financial systems, including LMS configuration, reporting, and data integrity
-- Partner with finance lead, accountants, and CPAs to support budgeting, reporting, and financial operations
-- Serve as Product Owner on Agile/Scrum Tiger Team, managing backlog, prioritizing features, and collaborating with cross-functional stakeholders
-- Drive process improvement and operational efficiency through documentation, workflow automation, and system configuration
-- Provide IT support, troubleshooting, and user training for financial and operational systems
+- Expanded automation of origination credit deallocation from roughly 30–40% to about 99%, using PowerShell, mouse and keyboard scripts, and LMS tools
+- Redesigned the firm's entire new matter setup process, spanning multiple handoffs, decisions and approvals, including conflict review
+- Oversee firmwide legal and financial systems, including LMS and iManage; administer security profiles and role-based access controls
+- Provide IT help desk support, troubleshooting, ticket resolution and user training
+- Serve as Product Owner on an Agile/Scrum Tiger Team, managing the backlog and working with cross-functional stakeholders
 
 ### U.S. Environmental Protection Agency (EPA), Region 10 – Seattle, WA
-**Paralegal / FOIA Case Manager** (September 2020 – January 2026)
-- Led systems modernization on national editorial board for EPA's FOIAXpress system
+**Paralegal** (October 2023 – January 2026); **FOIA Case Manager** (September 2020 – October 2023)
+- Served on the three-person national editorial board that rewrote the FOIAXpress User Manual
 - Designed custom analytical reporting tools for performance metrics and compliance
 - Managed complex eDiscovery operations using Relativity and RelOne Gov
-- Created standardized operating procedures and automated workflows
-- Built Python tool adopted by EPA Region 10; reduced manual work by 15%
+- Created standard operating procedures and file management guides
+- Built a Python tool, adopted by the Region 10 FOIA team, to sanitize file names
 
 ### Finca Sylvatica – Costa Rica
-**Founder & Technical Lead** (June 2005 – Present)
-- Designed proprietary relational database system for 1,000+ plant specimens
+**Founder & CEO** (June 2005 – Present)
+- Designed proprietary relational database system for thousands of plant specimens
 - Engineered sustainable technical infrastructure and operational systems
 - Developed training programs for 300+ international volunteers
 
@@ -107,4 +107,4 @@ Resume, CV, and professional portfolio showcasing multidisciplinary expertise in
 Combining rigorous academic training in software engineering with practical experience operating large-scale federal systems to build robust, scalable solutions for complex domain problems.
 
 ---
-*Last updated: November 2026*
+*Last updated: December 2026*
