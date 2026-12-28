@@ -69,10 +69,10 @@ Resume, CV, and professional portfolio showcasing multidisciplinary expertise in
 - **Associate's Degree, Integrated Studies** – Cascadia College (2004)
 
 ### Certifications
-- **AWS Certified Cloud Practitioner** (December 2026)
-- **CompTIA Security+** (March 2026)
-- **CompTIA Network+** (October 2026)
+- **AWS Certified Cloud Practitioner (CLF-C02)** (December 2026)
 - **Microsoft Certified: Azure Fundamentals (AZ-900)** (November 2026)
+- **CompTIA Network+** (October 2026)
+- **CompTIA Security+** (March 2026)
 - **Google AI Essentials** – Coursera (2025)
 - **Building AI (with Honors)** – MinnaLearn (2025)
 - **Elements of AI** – MinnaLearn (2025)
